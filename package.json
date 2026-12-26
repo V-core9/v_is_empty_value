@@ -41,6 +41,7 @@
   },
   "homepage": "https://github.com/V-core9/v_is_empty_value#readme",
   "devDependencies": {
+    "@faker-js/faker": "^8.4.0",
     "@rollup/plugin-commonjs": "^25.0.7",
     "@rollup/plugin-node-resolve": "^15.2.3",
     "@rollup/plugin-strip": "^3.0.4",

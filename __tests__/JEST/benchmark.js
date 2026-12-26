@@ -14,11 +14,13 @@ test('Benchmarking', () => {
       testFn(i)
     }
 
-    const avg = {}
-    avg.raw = getAverage(tsStart, Date.now(), itemCount)
-    avg.count = Math.trunc(avg.raw / 1000)
-    avg.time = Math.trunc(Date.now() - tsStart)
-    avg.done = Math.trunc(itemCount / milItems)
+    const raw = getAverage(tsStart, Date.now(), itemCount)
+    const avg = {
+      raw,
+      count: Math.trunc(raw / 1000),
+      time: Math.trunc(Date.now() - tsStart),
+      done: Math.trunc(itemCount / milItems)
+    }
 
     log(`${isName} AVG: ${avg.count}k/ms | ${avg.count}M/s | ${avg.time}ms  [T: ${avg.done}mil.]`)
 
